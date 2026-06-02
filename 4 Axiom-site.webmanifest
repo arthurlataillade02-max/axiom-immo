@@ -1,0 +1,16 @@
+{
+  "name": "Axiom — Analyse immobilière",
+  "short_name": "Axiom",
+  "description": "Opportunités immobilières à fort potentiel, analysées avant tout le monde.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#08101f",
+  "theme_color": "#0d1b3e",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
